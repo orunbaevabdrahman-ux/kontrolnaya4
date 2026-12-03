@@ -1,0 +1,32 @@
+[
+    {
+        "id" : 1,
+        "name" : "iphone",
+        "price" : 100000,
+        "inStock" : true
+    },
+    {
+        "id" : 2,
+        "name" : "samsung",
+        "price" : 80000,
+        "inStock" : false
+    },
+    {
+        "id" : 3,
+        "name" : "macBook",
+        "price" : 120000,
+        "inStock" : true
+    },
+    {
+        "id" : 4,
+        "name" : "Xiaomi",
+        "price" : 40000,
+        "inStock" : true
+    },
+    {
+        "id" : 5,
+        "name" : "Ipad",
+        "price" : 140000,
+        "inStock" : false
+    }
+]
